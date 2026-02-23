@@ -1,0 +1,10 @@
+*{
+    border: 1px solid red; 
+}
+.line-container{
+    display: flex;
+}
+.square{
+    height: 50px;
+    width: 50px;
+}
