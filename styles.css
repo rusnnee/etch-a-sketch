@@ -1,6 +1,6 @@
-*{
+/* *{
     border: 1px solid red; 
-}
+} */
 body {
   padding: 25px;
   background-color: rgb(189, 189, 189);
@@ -15,4 +15,10 @@ body {
 
 .line-container{
     display: flex;
+    gap: 4px;
+    margin: 4px; 
+}
+
+.square{
+    border-radius: 4px;
 }
